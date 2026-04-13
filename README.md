@@ -15,4 +15,5 @@ This is a simple calculator built using HTML and CSS.
 Open the index.html file in a browser to run the calculator.
 
 ## Author
-Your Name
+MUHUMUZA SENSOUS
+
